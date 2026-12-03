@@ -5,9 +5,8 @@
 <h1 align="center">Hi 👋, I'm Reyad Hoq</h1>
 
 <h3 align="center">
-  Node.js | React.js | Next.js | Express.js | Tailwind CSS |
-  HeroUI | daisyUI | BetterAuth | DOM manipulation |
-  LocalStorage | DevOps fundamentals | Linux CLI
+  TypeScript | Node.js | React.js | Next.js | Express.js | PostgreSQL | MongoDB | Tailwind CSS |
+  ShadcnUI | HeroUI | daisyUI | BetterAuth | DevOps fundamentals | Linux CLI
 </h3>
 
 <p align="center">
