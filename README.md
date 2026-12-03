@@ -11,7 +11,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=50C878&center=true&vCenter=true&width=600&lines=Hello!+there%2C;I+am+Reyad+Hoq;Nice+to+meet+you+😊"
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=0D9488&center=true&vCenter=true&width=600&lines=Hello!+there%2C;I+am+Reyad+Hoq;Nice+to+meet+you+😊"
   />
 </p>
 
